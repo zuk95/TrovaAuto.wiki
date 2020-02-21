@@ -24,4 +24,24 @@
 
 ----------------------------------------------------------------------------------------------------------------
 
+## Caso d'uso: Trova Auto
+**Scopo**: Indicare il punto su una mappa di dove si trova la macchina dell'utente(e cioè, dell'ultima posizione acquisita dall'utente) <br>
+**Livello**: Utente <br>
+**Attore Primario**: Utente <br>
+**Stackeholder e Interessi**: <br>
+* L'utente vuole, tramite l'app, vedere precisamente la posizione di dove la macchina è stata parcheggiata <br>
+
+**Precondizioni**: L'utente deve aver acquisito la posizione tramite l'app di quando la macchina è stata parcheggaita <br>
+**Successo garantito**:All'utente viene mostrata una mappa in cui è indicato il punto di dove la macchina si trova e il punto di dove l'utente si trova <br><br>
+**Scenario principale di successo**: <br>
+1. L'utente apre l'app <br>
+1. l'app gli propone la possibilità di trovare la sua auto <br>
+1. L'utente decide di trovare la sua auto <br>
+1. Il software, a questo punto, proporrà all'utente una mappa dell'ultima posizione acquisita tramite l'app e la propria in quel momento <br>
+1. L'utente può avere la possibilità di impostare un percorso visibile verso la sua auto tramite l'app <br><br>
+**Scenario Alternativo**: <br>
+* Il software non riesce a mostrare la mappa <br>
+1. L'utente viene segnalato dell'errore e del motivo per cui il software non sia riuscito a mostrare la mappa
+1. Una volta capito il problema, il software consiglia un'azione all'utente per risolvere l'anomalia
+
 
