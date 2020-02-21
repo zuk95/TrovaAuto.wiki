@@ -9,9 +9,7 @@
 * L'utente vuole, tramite l'app, poter acquisire precisamente la posizione di dove la macchina è stata parcheggiata <br>
 
 **Precondizioni**: Nessuna <br>
-**Successo garantito**:L'utente viene informato del successo dell'acquisizione della posizione <br>
-<br>
-
+**Successo garantito**:L'utente viene informato del successo dell'acquisizione della posizione <br><br>
 **Scenario principale di successo**: <br>
 1. L'utente apre l'app <br>
 1. l'app gli propone la possibilità di acquisire la posizione <br>
