@@ -13,12 +13,12 @@
 <br>
 
 **Scenario principale di successo**: <br>
-L'utente apre l'app <br>
-l'app gli propone la possibilità di acquisire la posizione <br>
-L'utente decide di acquisire la posizione <br>
-Il software, a questo punto, acquisirà e salverà la posizione dell'utente <br>
-Il software segnala all'utente dell'avvenuto successo <br>
-L'utente chiude l'app <br>
+1. L'utente apre l'app <br>
+1. l'app gli propone la possibilità di acquisire la posizione <br>
+1. L'utente decide di acquisire la posizione <br>
+1. Il software, a questo punto, acquisirà e salverà la posizione dell'utente <br>
+1. Il software segnala all'utente dell'avvenuto successo <br>
+1. L'utente chiude l'app <br>
 <br><br>
 ----------------------------------------------------------------------------------------------------------------
 
