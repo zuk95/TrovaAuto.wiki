@@ -1,6 +1,6 @@
-### Benvenuto nella wiki dell'app TrovaAuto!
+# Benvenuto nella wiki dell'app TrovaAuto!
 
-# Qui segue una breve descrizione panoramica di cos'è "Trova Auto".
+### Qui segue una breve descrizione panoramica di cos'è "Trova Auto".
 
 
 
