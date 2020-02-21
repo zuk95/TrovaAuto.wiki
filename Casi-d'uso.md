@@ -16,9 +16,8 @@
 1. L'utente decide di acquisire la posizione <br>
 1. Il software, a questo punto, acquisirà e salverà la posizione dell'utente <br>
 1. Il software segnala all'utente dell'avvenuto successo <br>
-1. L'utente chiude l'app <br>
-<br>
-**Scenario Alternativo** : <br>
+1. L'utente chiude l'app <br><br>
+**Scenario Alternativo**: <br>
 * Il software non riesce ad acquisire la posizione <br>
 1. L'utente viene segnalato dell'errore e del motivo per cui il software non sia riuscito ad acquisire la posizione
 1. Una volta capito il problema, il software consiglia un'azione all'utente per risolvere l'anomalia
