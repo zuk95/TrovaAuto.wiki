@@ -1,1 +1,1 @@
-# ### # Benvenuto nella wiki dell'app TrovaAuto!
+# Benvenuto nella wiki dell'app TrovaAuto!
