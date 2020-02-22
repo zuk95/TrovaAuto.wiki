@@ -1,5 +1,7 @@
 # Benvenuto nella wiki dell'app TrovaAuto!
 
+![](https://raw.githubusercontent.com/zuk95/TrovaAuto/master/Icone/Martz90-Hex-Car.ico)
+
 ### Qui segue una breve descrizione panoramica di cos'è "Trova Auto".
 
 Trova Auto è un'app per dispositivi android che ha come scopo di rispondere alla domanda fatidica che un po tutti ci poniamo quando andiamo a fare shopping in un centro commerciale... "Ma, dove ho parcheggiato?"
