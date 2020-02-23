@@ -15,7 +15,7 @@
 1. L'utente apre l'app <br>
 1. l'app gli propone la possibilità di acquisire la posizione <br>
 1. L'utente decide di acquisire la posizione <br>
-1. Il software, a questo punto, acquisirà e salverà la posizione dell'utente <br>
+1. Il software, a questo punto, acquisirà e salverà la posizione dell'utente(quindi quella dell'automobile) <br>
 1. Il software, inoltre, propone anche all'utente la possibilità di scattare una foto a un qualche cosa di simbolico per riconoscere esattamente il luogo del parcheggio che sarà associata alla posizione in corso di acquisizione e verrà proposta in seguito
 1. Il software segnala all'utente dell'avvenuto successo <br>
 1. L'utente chiude l'app <br><br>
