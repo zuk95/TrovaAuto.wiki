@@ -1,4 +1,4 @@
-### Elenco casi d'uso: <br>
+### Elenco casi d'uso principali: <br>
 * **Acquisisci Posizione**
 * **Trova Auto**
 ----------------------------------------------------------------------------------------------------------------
