@@ -1,0 +1,1 @@
+fatta a sezioni(che spiegano le pagine)
