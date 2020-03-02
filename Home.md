@@ -1,6 +1,6 @@
 # Benvenuto nella wiki dell'app TrovaAuto!
 
-![](https://raw.githubusercontent.com/zuk95/TrovaAuto/master/Icone/Martz90-Hex-Car.ico)
+![](https://raw.githubusercontent.com/zuk95/TrovaAuto/master/Icone/mainIcon.png)
 
 ### Qui segue una breve descrizione panoramica di cos'è "Trova Auto".
 
