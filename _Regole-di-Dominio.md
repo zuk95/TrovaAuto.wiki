@@ -1,0 +1,4 @@
+Per l'utilizzo di questa applicazione, si suppone che l'utente, una volta parcheggiata la macchina, **si ricordi di acquisire la sua posizione in quel momento**. Dal momento che molto spesso, quando si parcheggia in un luogo a noi sconosciuto, ci si pone quasi sempre la problematica del **ritrovare la propria auto**, ecco che nasce quest'app.
+
+## **Acquisizione Posizione**
+Naturalmente, se l'utente si trova in luoghi con **poca copertura di rete o di ostacolo al corretto funzionamento del gps**(ad esempio in parcheggi sotterranei, eccetera), l'acquisizione della posizione potrebbe essere lenta e imprecisa.
