@@ -13,3 +13,4 @@ Trova Auto è un'app per dispositivi android che ha come scopo di rispondere all
 Indice documentazione
 * [Casi d'uso](https://github.com/zuk95/TrovaAuto/wiki/Casi-d'uso)
 * [Regole di dominio](https://github.com/zuk95/TrovaAuto/wiki/Regole-di-Dominio)
+* [Disponibile sul Play Store](https://play.google.com/store/apps/details?id=com.companyname.trovaauto)
